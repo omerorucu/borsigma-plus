@@ -1,5 +1,5 @@
 # BorSigma+
 
-BorSigma+, BorSigma'nın tüm sekmelerine ek olarak eğitim amaçlı sanal portföy (500.000 TL + 10.000 USD), rapor ve danışman paneli içerir. Gerçek para yoktur. Eğitim ve analiz amaçlıdır; yatırım tavsiyesi değildir. Fiyatlar Yahoo Finance'ın gecikmeli ve resmî olmayan verisidir.
+BorSigma+ 1.3: ABD şirketlerinin mali tabloları SEC EDGAR'dan, BIST şirketlerinin mali tabloları İş Yatırım (KAP bildirimlerine dayalı, resmî olmayan) hizmetinden alınır. Kurulumla birlikte yaklaşık 5.400 şirketin hazır mali veri deposu gelir; program açılışta verilerin güncelliğini denetler, kullanıcıya sorar ve arka planda günceller. Bankalar ve sigortalar BIST tarafında henüz desteklenmez. Eğitim ve analiz amaçlıdır; yatırım tavsiyesi değildir. Fiyatlar Yahoo Finance'ın gecikmeli ve resmî olmayan verisidir.
 
-İndirme: **Releases** sayfasındaki imzalı zip dosyasını açın, `BorSigmaPlus.exe` çalıştırın. Windows 10/11, kurulum gerekmez. Kaynak kod bu depoda yayımlanmaz.
+İndirme: **Releases** sayfasındaki imzalı **Setup** dosyasını indirip çalıştırın. Windows 10/11 (64 bit). Taşınabilir sürüm yoktur. Kaynak kod bu depoda yayımlanmaz.
